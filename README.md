@@ -1,8 +1,20 @@
 # Video Pool
 
-Video Pool, written by James Hutchby for OCP in 1984, on the ZX Spectrum Next. It is the same game with a new engine: the table, the balls and the menus have up to 256 colours, the balls are hardware sprites, and everything moves at 50 pictures a second.
+Video Pool, written by James Hutchby for OCP in 1984, on the ZX Spectrum Next. It is the same game with a new engine: the table, the balls and the menus have up to 256 colours, the balls are hardware sprites, and everything moves at 50 pictures a second. It is made with [SPO/OGE](https://github.com/StalePixels/SPOOGE).
 
 It plays your own copy of the original. The balls, the texts, the rules' tables, the letters and the intro come from that file, and the game does nothing without it.
+
+<img src="docs/screenshots/break.png" width="320" height="256" alt="The balls of a break roll apart on the green table"> <img src="docs/screenshots/aim.png" width="320" height="256" alt="The mark is above the table, and the power grows"> <img src="docs/screenshots/title.png" width="320" height="256" alt="The intro: a pencil has signed below the big word POOL">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Video Pool Enhancer](https://spun.nextbestnetwork.com/catalogue/mprgyh). On a Next with SPUN:
+
+```
+.spun get mprgyh
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/mprgyh/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/video_pool](https://www.stalepixels.com/dev/spooge/video_pool/).
 
 ## What you need
 
@@ -44,8 +56,6 @@ make release
 ```
 
 The result is `build/release/VideoPool.nex`. The build does not need the original.
-
-The game is made with [SPO/OGE](https://github.com/StalePixels/SPOOGE) and [Git Init to Games Hit](https://github.com/StalePixels/gitinit2gameshit).
 
 ## Licence
 
