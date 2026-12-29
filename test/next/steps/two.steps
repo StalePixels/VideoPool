@@ -1,0 +1,25 @@
+20 press _
+26 release
+60 press 2
+66 release
+90 press B
+96 release
+170 snap player-1
+520 until show_aim 1
+525 press _
+531 release
+900 snap player-2
+1000 until show_aim 1
+1003 show who 1
+1003 show player 5
+1005 press _
+1011 release
+1100 snap foul
+1200 until show_aim 1
+1203 show who 1
+1203 show player 5
+1204 snap back
+1206 press ^_
+1212 release
+1240 snap menu
+1241 end

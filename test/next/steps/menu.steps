@@ -1,0 +1,33 @@
+20 press _
+26 release
+90 snap menu
+95 press V
+101 release
+150 press 2
+156 release
+175 snap rules
+180 press M
+186 release
+230 press 2
+236 release
+245 press S
+251 release
+260 press R
+266 release
+290 press Q
+300 release
+320 press W
+330 release
+350 press #
+360 release
+390 snap menu
+390 show key_left 1
+390 show key_right 1
+390 show key_fire 1
+390 show variation 1
+390 show large_pockets 1
+390 show two_players 1
+400 press E
+406 release
+470 snap editor
+480 end

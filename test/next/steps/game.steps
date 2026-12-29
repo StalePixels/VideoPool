@@ -1,0 +1,20 @@
+20 press _
+26 release
+90 press B
+96 release
+170 snap frame-1
+300 snap rack
+520 until show_aim 1
+525 snap aim
+530 press $
+545 release
+550 press _
+610 release
+612 log player 120
+640 snap break
+700 snap roll
+760 log player 0
+1100 until show_aim 1
+1105 snap next
+1110 show ticks_late 2
+1110 end

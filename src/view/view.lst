@@ -1,0 +1,7 @@
+view.c
+draw.c
+../../lib/gitinit2gameshit/src/layer2/sp_l2_320_clip_set.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_8bpp_pattern_upload.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_clip_set.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_layers_set.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_transparency_set.c

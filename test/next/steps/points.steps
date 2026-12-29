@@ -1,0 +1,24 @@
+20 press _
+26 release
+90 press B
+96 release
+520 until show_aim 1
+522 show ticks_late 2
+525 press _
+533 release
+560 poke player 27 02
+560 poke player 28 00
+560 poke player 63 06
+560 poke player 64 00
+700 snap points
+760 snap points
+810 snap total
+860 snap counting
+900 show player 5
+1000 until show_aim 1
+1003 show player 5
+1003 show shots 1
+1005 press _
+1011 release
+1150 snap shot-lost
+1160 end

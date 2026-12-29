@@ -1,0 +1,33 @@
+20 press _
+26 release
+60 press E
+66 release
+100 snap editor
+101 press 8
+180 release
+185 show aim_x 2
+190 press 5
+193 release
+199 show aim_x 2
+200 poke aim_x 0 BE73
+205 press 0
+209 release
+215 press 5
+280 release
+285 snap carried
+290 press 0
+294 release
+300 show player 30
+305 poke aim_x 0 A018
+310 press 0
+314 release
+330 snap play
+340 press _
+360 release
+440 snap rolls
+500 until show_aim 1
+505 snap again
+510 press ^_
+516 release
+540 snap menu
+541 end

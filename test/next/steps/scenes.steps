@@ -1,0 +1,24 @@
+20 press _
+26 release
+90 press B
+96 release
+520 until show_aim 1
+524 poke aim_x 0 FC5F
+530 press _
+590 release
+608 snap break-a
+612 snap break-b
+616 snap break-c
+620 snap break-d
+900 until show_aim 1
+905 poke aim_x 0 6033
+910 press _
+940 snap power-a
+944 snap power-b
+948 snap power-c
+962 release
+975 snap shot-a
+985 snap shot-b
+995 snap shot-c
+1005 snap shot-d
+1010 end

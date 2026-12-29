@@ -1,0 +1,24 @@
+20 press _
+26 release
+90 press B
+96 release
+520 until show_aim 1
+525 poke player 0 90010101
+525 poke player 4 00
+530 press _
+534 release
+640 snap foul
+700 show player 5
+850 snap over
+1100 snap name
+1105 press _
+1112 release
+1115 press M
+1118 release
+1122 press _
+1128 release
+1140 snap flags
+1230 snap down
+1420 snap up
+1600 snap done
+1601 end

@@ -1,0 +1,114 @@
+{
+ "regions": [
+  {
+   "name": "game",
+   "page": 48,
+   "first": "0x8000",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 545,
+     "length": 25000
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "game",
+   "region": "game",
+   "page": 52,
+   "pages": 1,
+   "pictures": [
+    "balls"
+   ]
+  }
+ ],
+ "sets": [
+  {
+   "name": "balls",
+   "first": 0,
+   "count": 64
+  }
+ ],
+ "pictures": [
+  {
+   "id": "balls/ball0",
+   "region": "game",
+   "address": "0xd000",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 16,
+   "sets": [
+    "balls"
+   ]
+  },
+  {
+   "id": "balls/ball1",
+   "region": "game",
+   "address": "0xd030",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 16,
+   "sets": [
+    "balls"
+   ]
+  },
+  {
+   "id": "balls/ball2",
+   "region": "game",
+   "address": "0xd060",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 16,
+   "sets": [
+    "balls"
+   ]
+  },
+  {
+   "id": "balls/ball3",
+   "region": "game",
+   "address": "0xd090",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 16,
+   "sets": [
+    "balls"
+   ]
+  },
+  {
+   "id": "balls/ball4",
+   "region": "game",
+   "address": "0xd0c0",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 16,
+   "sets": [
+    "balls"
+   ]
+  },
+  {
+   "id": "balls/ball5",
+   "region": "game",
+   "address": "0xd0f0",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 16,
+   "sets": [
+    "balls"
+   ]
+  },
+  {
+   "id": "balls/ball6",
+   "region": "game",
+   "address": "0xd120",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 16,
+   "sets": [
+    "balls"
+   ]
+  }
+ ],
+ "data": []
+}
